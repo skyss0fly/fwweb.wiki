@@ -1,4 +1,5 @@
 # Staff on funworld as of 2023
+**Any names not on here that should be here dm skyss0fly#3428. (must be staff on funworld)**
 # **Owners**
 _Llouise76_
 _Tyrian (busy)_
