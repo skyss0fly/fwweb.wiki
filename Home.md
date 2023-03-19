@@ -1,1 +1,1 @@
-Welcome to the fwweb wiki!
+Welcome to Tyrians Funworld! 
